@@ -12,34 +12,13 @@ rapid previsioning of B-Image
 node-E - This can be a wifi access point or a Node-B of UMTS or an eNode-B of LTE cellular access and associated Base station Tranceiver BTS where a compute cluster is available for cloudlet.
 B-Image Bootable base Image of an OS in a standard disk format like AMI, QCOW2, ISO etc.
 
-                                                                         +------------------+   
-                                                                         | Core Cloud       |   
-                                                    +-----------------+  | Application A    |   
-                                                    |                 |  |                  |   
-                                +                   |     Cloudelet A |  |                  |   
-                  +-+ +---------+         +---------+Application      |  +----+-------------+   
-           ++  ++               |         |         |                 |       |                 
-          ++  +                 |         |         |  Soft State     +-------+ State Replicator
-Antenna   |   + ++              |  +------++        +-------+---------+                         
-+---------+--+  +--------+   +--+--+BTS    |                |  XX     Cloudlet Motion           
-|Mobile Phone|  |Cofee   +         +-------+                |   X                               
-|Smart/Tablet++ |Shop/WiFi                         +--------+   XXX Cloudlet Motion             
-|Cloudlet Cli|  +-----+--+                   +---+ |              XX                            
-++ent(Moblet)|        |                      |CO +-+               XX                           
-+------------+        |         +---------+  +-+-+ |                                            
-                      +---------+WiFi     |    |   |           +----------------+               
-                                |AP       +----+   |           |Fast Provisioned|               
-                                +---------+        |           |Cloudlet A      |               
-                                                   |           |Application     +               
-                                                   +-----------+ B+Image + δ+Image              
-                                  Node+E                       |                +               
-                                                               +----------------+               
-
+https://etherpad.openstack.org/p/cloudlet
+Refer figure 1 on etherpad listed (use monospace font from menu * to view the figure under etherpad)
 
 Figure 1. Showing Moblet (Cloudlet client A) chasing Application in Cloud A using Node-E at edge as the subscriber moves from one location to another(with different access like wifi,cellular etc.) by Cloudlet in Motion from closest Cloud at the edge fro Node-E.
 
 This is achieved through 4 code base
 1. A Moblet Agent (Cloudlet Client on Mobile Device)
 2. A Cloudlet VM (container) running on nearest cloud Fast Provisioned using Base bootable OS image and runtime δ-Image as Mobile subscriber and device move from one to next location.
-3. A Cloudlet Global register that allows Cloudlet Provider registration and shareable and interoperable with simlar offerings from other providers.
+3. A Cloudlet Global register that allows Cloudlet Provider registration and shareable and inter-operable with simlar offerings from other providers.
 4. A replication mechanism between Cloud application and its soft-state little counterpart Cloudlet at Node-E.
