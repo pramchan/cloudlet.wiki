@@ -12,6 +12,7 @@ rapid previsioning of B-Image
 node-E - This can be a wifi access point or a Node-B of UMTS or an eNode-B of LTE cellular access and associated Base station Tranceiver BTS where a compute cluster is available for cloudlet.
 B-Image Bootable base Image of an OS in a standard disk format like AMI, QCOW2, ISO etc.
 
+
                                                                          +------------------+   
                                                                          | Core Cloud       |   
                                                     +-----------------+  | Application A    |   
@@ -34,6 +35,10 @@ Antenna   |   + ++              |  +------++        +-------+---------+
                                                    +-----------+ B+Image + δ+Image              
                                   Node+E                       |                +               
                                                                +----------------+               
+
+
+
+
 Figure 1. Showing Moblet (Cloudlet client A) chasing Application in Cloud A using Node-E at edge as the subscriber moves from one location to another(with different access like wifi,cellular etc.) by Cloudlet in Motion from closest Cloud at the edge fro Node-E.
 
 This is achieved through 4 code base
