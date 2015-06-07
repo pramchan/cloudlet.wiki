@@ -22,3 +22,5 @@ This is achieved through 4 code base
 2. A Cloudlet VM (container) running on nearest cloud Fast Provisioned using Base bootable OS image and runtime δ-Image as Mobile subscriber and device move from one to next location.
 3. A Cloudlet Global register that allows Cloudlet Provider registration and shareable and inter-operable with simlar offerings from other providers.
 4. A replication mechanism between Cloud application and its soft-state little counterpart Cloudlet at Node-E.
+
+CMU team led by Kiryong Ha is working on refactoring code for cloudlet for Openstack Kilo and will be available by 2015 June end.
